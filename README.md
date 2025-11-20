@@ -6,12 +6,10 @@ This repository is a  MERN (MongoDB, Express, React, Node) Task Manager app.
 - Backend (Express + Mongoose)
   - CRUD APIs: POST, GET, GET/:id, PUT, DELETE
   - Validation and error handling
-  - Optional query params: `status`, `page`, `limit` for filters/pagination
 - Frontend (React + Vite)
   - Task list, Add task form (title, description, status)
   - Edit and Delete
   - Filter by status (All/Pending/Completed)
-  - Basic validation messages
 - README, .gitignore
 
 ## How to run project ##
